@@ -1,0 +1,8 @@
+# Elona Online demo v0.1 - release archives (2026-12-25)
+# format: <sha256>  <filename>   (verify: sha256sum -c SHA256SUMS.txt  /  PowerShell Get-FileHash -Algorithm SHA256)
+# bytes: 88433616  ElonaOnline-demo-v0.1-mod.zip
+# bytes: 3362913  ElonaOnline-demo-v0.1-docs.zip
+# bytes: 5564121  ElonaOnline-demo-v0.1-dev.zip
+ebe775442cb5cffaeff28a8af10ddff1edd3ad1ebc273e9479e8abe1b6e23fd2  ElonaOnline-demo-v0.1-mod.zip
+30c7255ae50e89a66d44d089e8d59767ee41a33325c8fd7c240ec9c4878a4e6e  ElonaOnline-demo-v0.1-docs.zip
+740068f31c9c52dceafa3ec21e1b56f9e98ff642348453509649fee4a1713476  ElonaOnline-demo-v0.1-dev.zip
